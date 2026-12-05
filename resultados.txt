@@ -1,10 +1,12 @@
-America,4,Pumas,1
-Barcelona,2,Atletico de Madrid,1
-Manchester United,3,Cobentry,1
-Manchester City,2,Leeds,0
-Liverpool,2,Sunderland,1
-Real Madrid,1, Alaves,2
-Inter,4,Genoa,0
-PSG,2,Lorient,0
-Palmeiras,1,Estudiantes,0
-Boca Juniors,3,Platense,0
+America,2,Pumas,2
+America,2,Chivas,2
+CruzAzul,4,America,3
+America,1,CruzAzul,1
+Pumas,1,America,0
+Chivas,1,America,0
+Chivas,1,CruzAzul,1
+Chivas,3,Pumas,0
+CruzAzul,2,Chivas,1
+Pumas,1,Chivas,2
+Pumas,3,CruzAzul,3
+CruzAzul,0,Pumas,0

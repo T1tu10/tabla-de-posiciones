@@ -8,7 +8,12 @@ public class Tabla{
         
         while (lector.hasNextLine()){
             String linea = lector.nextLine();
-            System.out.println(linea);
+            String[] partes = linea.split(",");
+            String local = partes [0];
+            String golesLocal = partes [1];
+            String visitante = partes [2];
+            String golesVisitante = partes [3]; 
+            System.out.println(local +" "+ golesLocal +" - "+ golesVisitante + " " + visitante );
         }
         lector.close();
     }
