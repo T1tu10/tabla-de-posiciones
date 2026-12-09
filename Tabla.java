@@ -3,6 +3,8 @@ import java.util.Scanner;
 import java.io.FileNotFoundException;
 public class Tabla{
     public static void main (String[] args) throws FileNotFoundException{
+        Equipo prueba = new Equipo("America");
+        System.out.println(prueba.nombre + " "+prueba.puntos);
         File archivo = new File ("resultados.txt");
         Scanner lector = new Scanner (archivo);
         
