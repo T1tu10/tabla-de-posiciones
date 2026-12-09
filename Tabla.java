@@ -14,6 +14,16 @@ public class Tabla{
             String visitante = partes [2];
             String golesVisitante = partes [3]; 
             System.out.println(local +" "+ golesLocal +" - "+ golesVisitante + " " + visitante );
+            int numLocal = Integer.parseInt(golesLocal);
+            int numVisita = Integer.parseInt(golesVisitante);
+
+            if (numLocal > numVisita){
+                System.out.println("El equipo "+ local + " ha ganado el partido");
+            } else if (numVisita > numLocal) {
+                System.out.println("El equipo "+ visitante+ " ha ganado el partido");
+            }else{
+                System.out.println("Han empatado");
+            }
         }
         lector.close();
     }
